@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - Shoe Shop</title>
+
+    <!-- font awesome cdn link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+    <!-- custom css file link -->
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+
+<!-- header section starts  -->
+
+<header>
+
+    <a href="index.html" class="logo">
+        <img src="images/shoe.png" alt="Shoe Shop Logo"> 
+        shoe shop
+    </a>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="men.html">Men</a>
+        <a href="women.html">Women</a>
+        <a href="kids.html">Kids</a>
+        <a href="sports.html">Sports</a>
+    </nav>
+
+    <div class="icons">
+        <i class="fas fa-search"></i>
+        <i class="fas fa-user"></i>
+        <i class="fas fa-heart"></i>
+        <div id="menu-bar" class="fas fa-bars"></div>
+        <a href="cart.html" class="fas fa-shopping-cart" style="color: inherit;">
+            <span id="cart-count">0</span>
+        </a>
+    </div>
+
+</header>
+
+<!-- header section ends -->
+
+<!-- cart section starts -->
+<section class="cart" id="cart">
+    <h1 class="heading">Your <span>Cart</span></h1>
+
+    <div class="cart-container" id="cartContainer">
+        <!-- Cart items will be dynamically added here -->
+    </div>
+
+    <div class="cart-total">
+        <h3>Total: ₹<span id="totalAmount">0</span></h3>
+        <button id="clearCart" class="btn">Clear Cart</button>
+    </div>
+</section>
+<!-- cart section ends -->
+
+<!-- Load cart.js -->
+<script src="cart.js"></script>
+</body>
+</html>

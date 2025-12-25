@@ -1,0 +1,208 @@
+/* Cart page - Matching Flat Sportswear Style */
+
+/* Import shared styles */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@400;500;700&display=swap');
+
+:root {
+    --primary: #000000;
+    --secondary: #ffffff;
+    --accent: #e74c3c;
+    --text-main: #000000;
+    --text-muted: #767676;
+    --bg-color: #ffffff;
+    --border-color: #e5e5e5;
+    --transition: all 0.2s ease-in-out;
+    --font-heading: 'Oswald', sans-serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: var(--font-body);
+}
+
+.cart {
+    padding: 12rem 4rem 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.cart .heading {
+    font-family: var(--font-heading);
+    font-size: 4.8rem;
+    text-align: center;
+    margin-bottom: 4rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.cart .heading span {
+    color: var(--accent);
+}
+
+.cart-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border-top: 1px solid var(--border-color);
+    padding-top: 2rem;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem;
+    background: var(--secondary);
+    border-bottom: 1px solid var(--border-color);
+    transition: background-color 0.2s;
+}
+
+.cart-item:hover {
+    background: #f9f9f9;
+}
+
+.cart-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    background: #f5f5f5;
+    padding: 1rem;
+}
+
+.cart-item .content {
+    flex: 1;
+}
+
+.cart-item h3 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--text-main);
+    font-family: var(--font-body);
+}
+
+.cart-item p {
+    font-size: 1.4rem;
+    color: var(--text-muted);
+    margin: 0.3rem 0;
+}
+
+.cart-item .price-tag {
+    color: var(--text-main);
+    font-weight: 700;
+    font-size: 1.6rem;
+}
+
+.cart-item button {
+    padding: 0.8rem 2rem;
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    font-family: var(--font-heading);
+}
+
+.cart-item button:hover {
+    background: var(--accent);
+    color: var(--secondary);
+}
+
+.cart-total {
+    margin-top: 3rem;
+    padding: 2rem;
+    background: #f9f9f9;
+    text-align: right;
+    border: 1px solid var(--border-color);
+}
+
+.cart-total h3 {
+    font-size: 2.4rem;
+    margin-bottom: 2rem;
+    color: var(--text-main);
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+}
+
+.cart-total h3 span {
+    color: var(--text-main);
+    font-weight: 700;
+}
+
+.cart-total .btn,
+#clearCart {
+    padding: 1rem 3rem;
+    font-size: 1.4rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: inline-block;
+    margin-left: 1rem;
+    text-transform: uppercase;
+    font-family: var(--font-heading);
+}
+
+.cart-total .btn {
+    background: var(--primary);
+    color: var(--secondary);
+    border: 1px solid var(--primary);
+}
+
+.cart-total .btn:hover {
+    background: transparent;
+    color: var(--primary);
+}
+
+#clearCart {
+    background: transparent;
+    border: 1px solid var(--text-muted);
+    color: var(--text-muted);
+}
+
+#clearCart:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--secondary);
+}
+
+.cart-container p.empty-msg {
+    text-align: center;
+    font-size: 1.8rem;
+    color: var(--text-muted);
+    padding: 4rem;
+    text-transform: uppercase;
+    font-family: var(--font-heading);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .cart {
+        padding: 10rem 2rem 2rem;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cart-item img {
+        width: 100%;
+        max-width: 200px;
+    }
+
+    .cart-total {
+        text-align: center;
+    }
+
+    .cart-total .btn,
+    #clearCart {
+        display: block;
+        width: 100%;
+        margin: 1rem 0;
+    }
+}
